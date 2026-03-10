@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+diffusers
+torch
+accelerate
+transformers
+requests
+urllib3
